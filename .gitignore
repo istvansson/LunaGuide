@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+
+# Node
+node_modules/
+.env
+*.log
+
+# macOS zip artifacts
+__MACOSX/
